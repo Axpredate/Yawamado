@@ -1,0 +1,5 @@
+Terms of use of Yawamado
+
+Yawamado is free to use, at home and at work. You may share the unchanged download, with a link to its page on GitHub. You may not publish it, or a changed copy of
+it, under another name, or sell it. Presets that you make are yours. The app comes without any warranty. The libraries and the font in it have their
+own licences, which these terms do not change.
