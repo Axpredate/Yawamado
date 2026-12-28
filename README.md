@@ -37,10 +37,10 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 
 1. Download the file that ends with `-windows-x64.zip` from the [newest release](https://github.com/Axpredate/Yawamado/releases/latest).
 2. Right-click it, choose "Extract All", and pick a folder where it can stay, for example `Yawamado` in your user folder.
-3. Open `mapledesk.exe` in that folder. That is the inner name of the app.
+3. Open `yawamado.exe` in that folder.
 4. On the page "General" you can turn on "Start with Windows" and "Show in the Start menu".
 
-It needs no admin rights.
+It needs no admin rights. The files `mapledesk*.exe` in the folder only start the new programs; they are there for updates from older versions.
 
 **"Windows protected your PC":** Windows may show this at the first start, because the app is not signed with a paid certificate. If you got the
 file from the release page here, choose "More info", then "Run anyway".
