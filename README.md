@@ -45,6 +45,9 @@ It needs no admin rights. The files `mapledesk*.exe` in the folder only start th
 **"Windows protected your PC":** Windows may show this at the first start, because the app is not signed with a paid certificate. If you got the
 file from the release page here, choose "More info", then "Run anyway".
 
+**Smart App Control:** on some PCs this part of Windows 11 blocks programs without a signature completely, sometimes only some of them. Then the
+settings window or the moving scenery does not open, and the app says why. A version from the Microsoft Store is planned for these PCs.
+
 ## Updates
 
 15 seconds after it starts, the app asks GitHub once if there is a newer version. If so, it tells you and shows what is new. Nothing is
@@ -65,9 +68,9 @@ Measured on one PC on 28 and 29 December 2026, at 1920 x 1080, with Maple dusk a
 
 | | Memory of its own | Memory as in the Task Manager's "working set" | Processor |
 |---|---|---|---|
-| Widgets, no music | 16 to 21 MB | 44 to 56 MB | at most 16 ms in 8 seconds |
+| Widgets, no music | 16 to 22 MB | 44 to 62 MB | at most 16 ms in 8 seconds |
 | Settings window, only while it is open | 20 to 26 MB | 36 to 52 MB | none without input |
-| Moving scenery, if turned on | about 9 MB | not measured | 0.4 % of one core with leaves, up to 3 % at full strength |
+| Moving scenery, if turned on | 9 to 12 MB | 16 to 20 MB | 0.4 % of one core with leaves, up to 3 % at full strength |
 
 The sound bars use about 3 % of one core while music plays. Widgets behind other windows stop, and everything rests while the screen is locked.
 
