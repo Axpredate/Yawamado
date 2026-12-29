@@ -21,15 +21,26 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 
 ## Make it yours
 
-![The page Layout, where widgets are dragged on a small picture of the screen](images/window-layout.png)
+![The page Widgets, where a widget is dragged on a small picture of the screen](images/window-layout.png)
 
 - **Widgets:** clock, bar, calendar, dock, island, sound bars, and notes with a focus timer. Each has several looks and can be turned off.
-- **Layout:** drag the widgets on a small picture of your screen and pull a corner to change their size.
+- **Your order:** on the page "Widgets", drag them on a small picture of your screen and pull a corner to change their size.
 - **Wallpaper:** five drawn pictures come with the app. You can also use your own picture, or a folder of pictures that change by themselves.
 - **Moving scenery:** falling leaves, rain, snow, stars or fireflies over the picture.
+- **Video:** an MP4 file as wallpaper, without sound, up to 3840 x 2160. It rests when windows cover the desktop.
 - **Colors and fonts:** eight color sets, single colors, and the fonts on your PC.
+- **A bar of its own:** on any edge of the screen, floating or along the whole edge, clear, tinted or with a blurred piece of the wallpaper. It shows your
+  programs, the open windows with their names, the clock, and if you like music, sound, network, battery, processor, memory and graphics card. Off at first.
+- **Its own Start menu:** search, your programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
+- **Only one bar:** ours can hide the taskbar of Windows while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: press Windows+T to see it.
+- **Taskbar:** a preset can hide it, give it the color of the preset, move its buttons to the left, show the names of programs on them, show seconds in the clock, and
+  hide the search or the button "Task view".
+- **Look of Windows:** a preset can choose light or dark, the accent color and the mouse pointer, hide the desktop icons, make the lists in the Explorer compact, and bring
+  back its classic menu. Folders that you pick get an icon in the color of the preset.
+- **Easy to find:** the first page has the looks and four large switches. Search every setting with Ctrl+F, and take back a change with Ctrl+Z.
+- **Nothing is lost:** your own settings of Windows come back with another preset and when you quit the app.
 - **Your programs:** put them into the bar, the dock or the island.
-- **Sharing:** save your setup as a preset, export it as one file and give it to a friend.
+- **Sharing:** save your setup as a preset, export it, or only its colors, layout or single widgets, as one file and give it to a friend.
 
 ![The page Wallpaper with moving scenery](images/window-wallpaper.png)
 
@@ -60,7 +71,9 @@ is kept in the folder `previous-version`. You can turn off the question at the s
   as with every page that you visit.
 - There is no account, no advertising and no tracking.
 - The title of the music and the sound level come from Windows and are used only to draw them. Sound is not recorded.
-- An exported preset has the picture, colors, fonts and layout. Your programs and private settings are not in it.
+- The names of open windows are used only to draw them in the bar. They are never saved or sent.
+- The option "Windows key" of the bar is off at first. If you turn it on, the app asks at each key only "is it the Windows key?". Nothing is kept or sent. A virus scanner may still ask about it.
+- An exported preset has the picture, colors, fonts and layout, and up to 20 pictures of its slide show with their names. A video is not in it. Your programs and private settings are not in it.
 
 ## What it uses
 
@@ -69,8 +82,9 @@ Measured on one PC on 28 and 29 December 2026, at 1920 x 1080, with Maple dusk a
 | | Memory of its own | Memory as in the Task Manager's "working set" | Processor |
 |---|---|---|---|
 | Widgets, no music | 16 to 22 MB | 44 to 62 MB | at most 16 ms in 8 seconds |
-| Settings window, only while it is open | 20 to 26 MB | 36 to 52 MB | none without input |
+| Settings window, only while it is open | 18 to 26 MB | 36 to 52 MB | none without input |
 | Moving scenery, if turned on | 9 to 12 MB | 16 to 20 MB | 0.4 % of one core with leaves, up to 3 % at full strength |
+| Video of 1920 x 1080, if turned on | 96 to 105 MB | not measured | about 4 % of one core |
 
 The sound bars use about 3 % of one core while music plays. Widgets behind other windows stop, and everything rests while the screen is locked.
 
@@ -86,21 +100,23 @@ The sound bars use about 3 % of one core while music plays. Widgets behind other
 **How do I remove it?** On the page "Presets", choose "My own setup"; that brings back your wallpaper from
 before, unless you have picked another one for it. On the page "General", turn off "Start with
 Windows" and "Show in the Start menu". Then quit the app in its menu beside the clock of Windows and delete its folder. To delete your settings
-too, delete the folder `%APPDATA%\MapleDesk`.
+too, delete the folder `%APPDATA%\Yawamado`, and `%APPDATA%\MapleDesk` if it is there.
 
-**Where are my settings?** In `%APPDATA%\MapleDesk`. Paste that into the address line of the Explorer.
+**Where are my settings?** In `%APPDATA%\Yawamado`. Paste that into the address line of the Explorer.
+In older versions the folder was `MapleDesk`. It stays as a copy; you may delete it.
 
-**How do I share a preset?** On the page "Presets", choose "Export...". The other person chooses "Import a preset...", or drops the file on the window.
+**How do I share a preset?** On the page "Presets", choose "All of it..." or "Only some of it..." in the row "Share this preset". The other person chooses "Import a preset...", or drops the
+file on the window, and sees what is in it first. Files with only some parts need version 0.2.0 or newer.
 Share only pictures and fonts that you may give to others.
 
 **Is the source code here?** No. The code is not public. This page has the finished app, its description and a place to report problems.
 
-**Something is wrong?** Please [report it](https://github.com/Axpredate/Yawamado/issues). The file `%APPDATA%\MapleDesk\logs\mapledesk.log` can help. It can
+**Something is wrong?** Please [report it](https://github.com/Axpredate/Yawamado/issues). The file `%APPDATA%\Yawamado\logs\yawamado.log` can help. It can
 have folder names of your PC in it, so read it before you share it.
 
 ## Planned
 
-Ideas for later versions, without dates: videos as wallpaper, sharing slides together with a preset, and a search for your programs.
+Ideas for later versions, without dates: widgets that you build yourself, and presets that change by the time of day.
 
 ## Credits
 
