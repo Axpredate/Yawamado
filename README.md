@@ -32,7 +32,7 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 - **A bar of its own:** on any edge of the screen, floating or along the whole edge, clear, tinted or with a blurred piece of the wallpaper. It shows your
   programs, the open windows with their names, the clock, and if you like music, sound, network, battery, processor, memory and graphics card. Off at first.
 - **Its own Start menu:** search, your programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
-- **Only one bar:** ours can hide the taskbar of Windows while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: press Windows+T to see it.
+- **Only one bar:** ours can hide the taskbar of Windows completely while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: the arrow on our bar shows it for a moment. Turn the bar off or close Yawamado, and the taskbar comes back.
 - **Taskbar:** a preset can hide it, give it the color of the preset, move its buttons to the left, show the names of programs on them, show seconds in the clock, and
   hide the search or the button "Task view".
 - **Look of Windows:** a preset can choose light or dark, the accent color and the mouse pointer, hide the desktop icons, make the lists in the Explorer compact, and bring
