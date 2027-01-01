@@ -30,17 +30,17 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 - **Video:** an MP4 file as wallpaper, without sound, up to 3840 x 2160. It rests when windows cover the desktop.
 - **Colors and fonts:** eight color sets, single colors, and the fonts on your PC.
 - **A bar of its own:** on any edge of the screen, floating or along the whole edge, clear, tinted or with a blurred piece of the wallpaper. It shows your
-  programs, the open windows with their names, the clock, and if you like music, sound, network, battery, processor, memory and graphics card. Off at first.
+  programs, the open windows with their names and the clock, and, if you like, music, sound, network, battery, processor, memory and graphics card. Off at first.
 - **Its own Start menu:** search, your programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
 - **Only one bar:** ours can hide the taskbar of Windows completely while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: the arrow on our bar shows it for a moment. Turn the bar off or close Yawamado, and the taskbar comes back.
-- **Taskbar:** a preset can hide it, give it the color of the preset, move its buttons to the left, show the names of programs on them, show seconds in the clock, and
+- **Taskbar:** a preset can hide the taskbar or give it the color of the preset. It can move its buttons to the left, show the names of programs on them, show seconds in the clock, and
   hide the search or the button "Task view".
-- **Look of Windows:** a preset can choose light or dark, the accent color and the mouse pointer, hide the desktop icons, make the lists in the Explorer compact, and bring
-  back its classic menu. Folders that you pick get an icon in the color of the preset.
+- **Look of Windows:** a preset can choose light or dark, the accent color and the mouse pointer. It can hide the desktop icons, make the lists in the Explorer compact, and bring
+  back the classic menu. Folders that you pick get an icon in the color of the preset.
 - **Easy to find:** the first page has the looks and four large switches. Search every setting with Ctrl+F, and take back a change with Ctrl+Z.
 - **Nothing is lost:** your own settings of Windows come back with another preset and when you quit the app.
 - **Your programs:** put them into the bar, the dock or the island.
-- **Sharing:** save your setup as a preset, export it, or only its colors, layout or single widgets, as one file and give it to a friend.
+- **Sharing:** save your setup as a preset and export it as one file for a friend. You can also share only its colors, layout or single widgets.
 
 ![The page Wallpaper with moving scenery](images/window-wallpaper.png)
 
@@ -49,9 +49,9 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 1. Download the file that ends with `-windows-x64.zip` from the [newest release](https://github.com/Axpredate/Yawamado/releases/latest).
 2. Right-click it, choose "Extract All", and pick a folder where it can stay, for example `Yawamado` in your user folder.
 3. Open `yawamado.exe` in that folder.
-4. On the page "General" you can turn on "Start with Windows" and "Show in the Start menu".
+4. The first page asks if the app shall start with Windows. You can change that later on the page "General", and turn on "Show in the Start menu" there.
 
-It needs no admin rights. The files `mapledesk*.exe` in the folder only start the new programs; they are there for updates from older versions.
+It needs no administrator rights. The files `mapledesk*.exe` in the folder only start the new programs; they are there for updates from older versions.
 
 **"Windows protected your PC":** Windows may show this at the first start, because the app is not signed with a paid certificate. If you got the
 file from the release page here, choose "More info", then "Run anyway".
@@ -81,7 +81,7 @@ Measured on one PC on 28 and 29 December 2026, at 1920 x 1080, with Maple dusk a
 
 | | Memory of its own | Memory as in the Task Manager's "working set" | Processor |
 |---|---|---|---|
-| Widgets, no music | 16 to 22 MB | 44 to 62 MB | at most 16 ms in 8 seconds |
+| Widgets, no music | 16 to 22 MB | 44 to 62 MB | at most 16 milliseconds in 8 seconds |
 | Settings window, only while it is open | 18 to 26 MB | 36 to 52 MB | none without input |
 | Moving scenery, if turned on | 9 to 12 MB | 16 to 20 MB | 0.4 % of one core with leaves, up to 3 % at full strength |
 | Video of 1920 x 1080, if turned on | 96 to 105 MB | not measured | about 4 % of one core |
@@ -99,11 +99,14 @@ The sound bars use about 3 % of one core while music plays. Widgets behind other
 
 **How do I remove it?** On the page "Presets", choose "My own setup"; that brings back your wallpaper from
 before, unless you have picked another one for it. On the page "General", turn off "Start with
-Windows" and "Show in the Start menu". Then quit the app in its menu beside the clock of Windows and delete its folder. To delete your settings
+Windows" and "Show in the Start menu". That also removes its task in the Task Scheduler of Windows, which starts it soon after you sign in. Then quit the app in its menu beside the clock of Windows and delete its folder. To delete your settings
 too, delete the folder `%APPDATA%\Yawamado`, and `%APPDATA%\MapleDesk` if it is there.
 
 **Where are my settings?** In `%APPDATA%\Yawamado`. Paste that into the address line of the Explorer.
 In older versions the folder was `MapleDesk`. It stays as a copy; you may delete it.
+
+**The app says that my settings file was damaged?** That can happen when the PC loses power while it saves. The app then uses the copy from before the last change. The damaged
+file is kept beside it as `config.toml.damaged` at the next change.
 
 **How do I share a preset?** On the page "Presets", choose "All of it..." or "Only some of it..." in the row "Share this preset". The other person chooses "Import a preset...", or drops the
 file on the window, and sees what is in it first. Files with only some parts need version 0.2.0 or newer.
