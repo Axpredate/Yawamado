@@ -31,6 +31,7 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 - **Colors and fonts:** eight color sets, single colors, and the fonts on your PC.
 - **A bar of its own:** on any edge of the screen, floating or along the whole edge, clear, tinted or with a blurred piece of the wallpaper. It shows your
   programs, the open windows with their names and the clock, and, if you like, music, sound, network, battery, processor, memory and graphics card. Off at first.
+  Right-click a program to pin it, to start it as administrator or to see where its file is, or drop a program on the bar to pin it. The bar can stay, hide until the mouse comes, or hide only while a window reaches it.
 - **Its own Start menu:** search, your programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
 - **Only one bar:** ours can hide the taskbar of Windows completely while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: the arrow on our bar shows it for a moment. Turn the bar off or close Yawamado, and the taskbar comes back.
 - **Taskbar:** a preset can hide the taskbar or give it the color of the preset. It can move its buttons to the left, show the names of programs on them, show seconds in the clock, and
