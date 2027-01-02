@@ -32,7 +32,8 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 - **A bar of its own:** on any edge of the screen, floating or along the whole edge, clear, tinted or with a blurred piece of the wallpaper. It shows your
   programs, the open windows with their names and the clock, and, if you like, music, sound, network, battery, processor, memory and graphics card. Off at first.
   Right-click a program to pin it, to start it as administrator or to see where its file is, or drop a program on the bar to pin it. The bar can stay, hide until the mouse comes, or hide only while a window reaches it.
-- **Its own Start menu:** search, your programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
+- **A quick panel:** click the sound, the network or the battery on the bar for volume, brightness, music and the next preset. First turn these values on for the bar.
+- **Its own Start menu:** search for programs, settings and files, type `12*3` or `5 km in mi` for the answer, your pinned programs, and the buttons to lock or shut down the PC. The button in the bar opens it, and the Windows key too if you turn that on.
 - **Only one bar:** ours can hide the taskbar of Windows completely while it is on. This is new and hardly tested yet. The icons of other programs beside the clock stay in the taskbar: the arrow on our bar shows it for a moment. Turn the bar off or close Yawamado, and the taskbar comes back.
 - **Taskbar:** a preset can hide the taskbar or give it the color of the preset. It can move its buttons to the left, show the names of programs on them, show seconds in the clock, and
   hide the search or the button "Task view".
@@ -42,6 +43,8 @@ In the pictures the calendar is turned on and the focus timer is running. At fir
 - **Nothing is lost:** your own settings of Windows come back with another preset and when you quit the app.
 - **Your programs:** put them into the bar, the dock or the island.
 - **Sharing:** save your setup as a preset and export it as one file for a friend. You can also share only its colors, layout or single widgets.
+
+![The quick panel above the bar, with music, volume and brightness](images/quick-panel.png)
 
 ![The page Wallpaper with moving scenery](images/window-wallpaper.png)
 
